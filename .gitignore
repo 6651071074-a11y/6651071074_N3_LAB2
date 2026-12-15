@@ -1,0 +1,6 @@
+node_modules/
+dist/
+src_backup/
+.env
+.env.*
+!.env.example
