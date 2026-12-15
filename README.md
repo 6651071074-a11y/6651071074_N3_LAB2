@@ -1,5 +1,8 @@
 # TicketVN – Đặt vé sự kiện
 
+**Thư mục nộp:** `6651071074_LAB2`  
+**Tên repository đề xuất:** `6651071074-lab2-dat-ve-su-kien`
+
 Bài thực hành **Lab 2 – Thiết kế Web**. Website đặt vé sự kiện (âm nhạc, hội thảo, thể thao, triển lãm, ẩm thực, sân khấu).
 
 ## Biến thể cá nhân hóa
@@ -16,6 +19,8 @@ TypeScript (`strict: true`, không dùng `any`) · Vite · React 18 (Hooks) · T
 `useReducer` + Context API · dnd-kit · ESLint · Vitest.
 
 ## Chạy dự án
+
+Yêu cầu Node.js **22.22.2 trở lên** (phù hợp phiên bản jsdom trong lockfile).
 
 ```bash
 npm install
@@ -42,6 +47,8 @@ npm run test       # Vitest
 - **Accessibility**: `alt` cho mọi ảnh, `aria-label` cho nút icon, modal đóng bằng Esc và bẫy focus, liên kết "bỏ qua điều hướng", tương phản đạt AA.
 
 ## Triển khai
+
+Dự án hiện cấu hình cho Vercel/Netlify bằng `BrowserRouter` và rewrite SPA. Nếu chuyển sang GitHub Pages, cần đổi sang `HashRouter` và cấu hình `base` đúng đường dẫn repository.
 
 - **Vercel**: import repository, framework preset *Vite*; `vercel.json` đã cấu hình rewrite cho SPA.
 - **Netlify**: build command `npm run build`, publish directory `dist`; `public/_redirects` đã cấu hình sẵn.
