@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+  <title>Poster sự kiện Âm nhạc</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <ellipse cx="330" cy="290" rx="46" ry="34" fill="#fff" fill-opacity=".92"/><ellipse cx="520" cy="262" rx="46" ry="34" fill="#fff" fill-opacity=".92"/><rect x="368" y="110" width="12" height="180" fill="#fff" fill-opacity=".92"/><rect x="558" y="82" width="12" height="180" fill="#fff" fill-opacity=".92"/><path d="M368 110 L570 82 L570 134 L368 162 Z" fill="#fff" fill-opacity=".92"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff" fill-opacity=".9">ÂM NHẠC</text>
+</svg>

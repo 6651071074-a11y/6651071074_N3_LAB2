@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+  <title>Poster sự kiện Ẩm thực</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#991b1b"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <path d="M230 215 H570 A170 170 0 0 1 230 215 Z" fill="#fff" fill-opacity=".92"/><rect x="330" y="345" width="140" height="18" rx="9" fill="#fff" fill-opacity=".92"/><path d="M330 175 Q310 145 330 115 Q350 85 330 60 M400 175 Q380 145 400 115 Q420 85 400 60 M470 175 Q450 145 470 115 Q490 85 470 60" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="12" stroke-linecap="round"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff" fill-opacity=".9">ẨM THỰC</text>
+</svg>

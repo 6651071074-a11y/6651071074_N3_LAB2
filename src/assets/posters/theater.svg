@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+  <title>Poster sự kiện Sân khấu</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#581c87"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <path d="M170 70 H630 V90 Q560 160 520 360 H280 Q240 160 170 90 Z" fill="#fff" fill-opacity=".92"/><path d="M400 90 V360" stroke="#7f1d1d" stroke-width="8"/><path d="M290 90 Q330 200 300 360 M510 90 Q470 200 500 360" fill="none" stroke="#7f1d1d" stroke-width="8"/><ellipse cx="400" cy="372" rx="260" ry="16" fill="#fff" fill-opacity=".6"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff" fill-opacity=".9">SÂN KHẤU</text>
+</svg>
